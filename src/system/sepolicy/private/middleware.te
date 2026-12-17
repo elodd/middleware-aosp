@@ -1,0 +1,8 @@
+# SELinux policy for the middleware system service.
+# Verify against the policy in your AOSP tree before merging. Attribute names change between releases.
+
+# The service runs in system_server and is registered with servicemanager under this type.
+type middleware_service, system_server_service, service_manager_type;
+
+# Apps may look the service up. Only the permission check in MiddlewareService decides who reads values.
+allow { appdomain -isolated_app } middleware_service:service_manager find;

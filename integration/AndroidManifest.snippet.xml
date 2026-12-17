@@ -1,0 +1,4 @@
+<!-- Add inside <manifest> in frameworks/base/core/res/AndroidManifest.xml. -->
+<permission
+    android:name="com.example.permission.READ_MIDDLEWARE"
+    android:protectionLevel="signature|privileged" />
